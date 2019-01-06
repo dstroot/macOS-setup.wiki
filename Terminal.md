@@ -1,4 +1,4 @@
-# Terminal Setup
+## Introduction
 
 The two most popular terminal programs (according to me) are iTerm2 and Hyper. I currently go back and forth but I trust iTerm2 more as I have used it much longer. Using Visual Studio Code also means I have a ready terminal embedded there so I have less need of an external terminal.
 

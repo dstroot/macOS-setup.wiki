@@ -1,4 +1,4 @@
-# Python
+## Introduction
 
 The latest version of MacOS, Mojave, comes with Python 2.7.10 out of the box. You do not need to install or configure anything else to use Python 2.
 

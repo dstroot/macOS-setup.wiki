@@ -1,4 +1,4 @@
-# Homebrew
+## Introduction
 
 Install the [Homebrew](https://brew.sh/) package manager. This will allow you to install almost any app from the command line.
 

@@ -1,4 +1,4 @@
-# Bootstrapping a new system
+## Here are the steps
 
 1. Install macOS (in case this isn't a brand new system and you are reloading)
 1. If you are really OCD and want a capitalized user account...

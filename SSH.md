@@ -1,4 +1,4 @@
-# SSH
+## Introduction
 
 If you use SSH (Secure Shell) to connect to any remote hosts via the command line, you can simplify the process.
 
