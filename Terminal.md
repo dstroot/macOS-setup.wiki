@@ -7,4 +7,6 @@ The two most popular terminal programs (according to me) are iTerm2 and Hyper. I
   - [Iterm2-color-schemes](http://iterm2colorschemes.com/)
   - Font: Source Code Pro Light
 
+- **Hyper**: [Hyper](https://hyper.is/) is the "new hotness". Since it's electron based it is highly configurable but maybe a bit slow and more of a resource hog. "Hyper Helper" takes about 400 MB of memory on my machine while "Iterm2" takes about 125 MB. So if speed and resources matter I recommend iTerm2.
+
 The main concerns with getting your terminal program setup are your **color scheme** and your **font**.
