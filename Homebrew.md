@@ -8,3 +8,9 @@ Since we are smarter than the average bear we know that Mike McQuaid, who is a m
 - Installs software from a user's Brewfile in their https://github.com/username/homebrew-brewfile repository or .Brewfile in their home directory.
 
 Strap is the main foundation of our automated installation and configuration.
+
+### brewfile
+
+### Mac App Store
+
+The Mac App Store command line interface, or [mas-cli](https://github.com/mas-cli/mas), will allow you to install and manage apps from the Mac App Store. This is really powerful.
