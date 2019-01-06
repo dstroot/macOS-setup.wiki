@@ -4,5 +4,6 @@
 - [ZSH](https://github.com/dstroot/macOS-setup/wiki/ZSH)
 - [SSH](https://github.com/dstroot/macOS-setup/wiki/SSH)
 - [Homebrew](https://github.com/dstroot/macOS-setup/wiki/Homebrew)
+- [Python](https://github.com/dstroot/macOS-setup/wiki/Python)
 - [FAQ : General](https://github.com/dstroot/macOS-setup/wiki/FAQ%20:%20General)
 - [FAQ : Operational](https://github.com/dstroot/macOS-setup/wiki/FAQ%20:%20Operational)
