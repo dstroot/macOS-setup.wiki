@@ -9,6 +9,7 @@ The two most popular terminal programs (according to me) are iTerm2 and Hyper. I
 1. <a href="#building">Building</a>
 
 <a name="binaries" />
+
 ## Binaries
 
 - **Terminal: iTerm2** for our terminal program. [iTerm2](http://iterm2.com/) is free and it rocks. Your settings will be backed up by Mackup. Resources:
