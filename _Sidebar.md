@@ -1,7 +1,7 @@
 - [Home](https://github.com/dstroot/macOS-setup/wiki)
 - [Getting Started](https://github.com/dstroot/macOS-setup/wiki/Getting-Started)
 - [How it Works](https://github.com/dstroot/macOS-setup/wiki/How-it-Works)
-- [How To Use](https://github.com/dstroot/macOS-setup/wiki/How-To-Use)
+- [Terminal](https://github.com/dstroot/macOS-setup/wiki/Terminal)
 - [Operations](https://github.com/dstroot/macOS-setup/wiki/Operations)
 - [Configuration](https://github.com/dstroot/macOS-setup/wiki/Configuration)
 - [Metrics](https://github.com/dstroot/macOS-setup/wiki/Metrics-and-Monitoring)
