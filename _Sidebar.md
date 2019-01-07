@@ -3,6 +3,7 @@
 - [Terminal](https://github.com/dstroot/macOS-setup/wiki/Terminal-setup)
 - [ZSH](https://github.com/dstroot/macOS-setup/wiki/ZSH)
 - [SSH](https://github.com/dstroot/macOS-setup/wiki/SSH)
+- [Mackup](https://github.com/dstroot/macOS-setup/wiki/Mackup)
 - [Homebrew](https://github.com/dstroot/macOS-setup/wiki/Homebrew)
 - [Python](https://github.com/dstroot/macOS-setup/wiki/Python)
 - [FAQ : General](https://github.com/dstroot/macOS-setup/wiki/FAQ%20:%20General)
