@@ -15,9 +15,6 @@ Strap -> | Sets some configuration and security settings
          | Installs Xcode Command Line Tools
              |-> | Installs the Xcode Command Line Tools (for compilers and Unix tools)
                  | Agree to the Xcode license (for using compilers without prompts)
-         | Installs Xcode Command Line Tools
-             |-> | Installs the Xcode Command Line Tools (for compilers and Unix tools)
-                 | Agree to the Xcode license (for using compilers without prompts)
          | Installs Homebrew
              |-> | Installs Homebrew (for installing command-line software)
                  | Installs Homebrew Bundle (for bundler-like Brewfile support)
