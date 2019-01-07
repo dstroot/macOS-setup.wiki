@@ -14,3 +14,5 @@ Strap is the main foundation of our automated installation and configuration.
 ### Mac App Store
 
 The Mac App Store command line interface, or [mas-cli](https://github.com/mas-cli/mas), will allow you to install and manage apps from the Mac App Store. This is really powerful.
+
+If you’re setting up for the first time, you’ll have to install App Store software through the App Store itself, but if you’ve installed them before, you’ll be able to use Homebrew and Mas to install all your programs from the command line.
