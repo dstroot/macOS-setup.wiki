@@ -23,7 +23,6 @@ Strap -> | Sets some configuration and security settings
                  | Installs Homebrew Bundle (for bundler-like Brewfile support)
                  | Installs Homebrew Services (for managing Homebrew-installed services)
                  | Installs Homebrew Cask (for installing graphical software)
-         
          | Clones dotfiles from a user's https://github.com/username/dotfiles repository and runs script/setup to configure them. We leverage this to call other scripts.
          | Clones a user's https://github.com/username/homebrew-brewfile repository and installs software specified in the user's Brewfile (or from the .Brewfile in their home directory).
          | Set's up Git = set Git's name, email and GitHub token.
