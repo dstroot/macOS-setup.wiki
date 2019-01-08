@@ -1,15 +1,8 @@
 ## Introduction
 
-
+Confession: I have too many aliases.  I can't remember them all and if you don't use them why set them up? I need to rethink this!  
 
 ### Aliases (trying to keep them all documented here)
-
-**type:** `alias` (Boy I wish readme's supported GFM - then the list below would not be gibberish)
-
-| Left-aligned | Center-aligned | Right-aligned |
-| :----------- | :------------: | ------------: |
-| git status   |   git status   |    git status |
-| git diff     |    git diff    |      git diff |
 
 | Alias                | =   | This                                                                                             |
 | -------------------- | --- | ------------------------------------------------------------------------------------------------ |
@@ -141,3 +134,9 @@
 | z                    | =   | 'z 2>&1'                                                                                         |
 | zshconfig            | =   | 'atom ~/.zshrc'                                                                                  |
 
+#### Table experiment - you can define alignment using a ":" - see below:
+
+| Left-aligned | Center-aligned | Right-aligned |
+| :----------- | :------------: | ------------: |
+| git status   |   git status   |    git status |
+| git diff     |    git diff    |      git diff |
