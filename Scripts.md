@@ -7,11 +7,11 @@ The script I run on really regular basis (every few days) is called `dot`. I thi
 
 The other script is only run when setting up a new machine. It is called [setup](https://github.com/dstroot/dotfiles/blob/master/script/setup) (naturally) and it is called automatically by [Strap](https://github.com/MikeMcQuaid/strap). The steps in the script are explained below.  
 
-### Maintenance script (dot):
+### Maintenance script ([dot](https://github.com/dstroot/dotfiles/blob/master/bin/dot)):
 
 `dot` is a simple script that keeps everything tip top. Occasionally run `dot` from time to time to keep your environment fresh and up-to-date. You can find this script in `~/.dotfiles/bin/`.
 
-### [setup](https://github.com/dstroot/dotfiles/blob/master/script/setup) script
+### Setup script ([setup](https://github.com/dstroot/dotfiles/blob/master/script/setup))
 
 1. Installs .oh-my-zsh
 1. Installs Google Fonts (may get rid of this as I don't use too many exotic fonts) 
