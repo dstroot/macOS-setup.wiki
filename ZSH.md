@@ -4,3 +4,8 @@
   - [Why Zsh](http://code.joejag.com/2014/why-zsh.html)
   - [Pure prompt](https://github.com/sindresorhus/pure)
   - [Powerlevel9k prompt](https://github.com/bhilburn/powerlevel9k)
+
+
+### Components
+
+Anything with an extension of .zsh in ~/.oh-my-zsh/custom will get automatically included into your shell.
