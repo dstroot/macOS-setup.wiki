@@ -11,6 +11,8 @@ The other script is only run when setting up a new machine. It is called [setup]
 
 `dot` is a simple script that keeps everything tip top. Occasionally run `dot` from time to time to keep your environment fresh and up-to-date. You can find this script in `~/.dotfiles/bin/`.
 
+NOTE: Anything in `~/.dotfiles/bin/` is in your `$PATH` and available everywhere.
+
 ### Setup script ([setup](https://github.com/dstroot/dotfiles/blob/master/script/setup))
 
 1. Installs .oh-my-zsh
@@ -32,11 +34,6 @@ The other script is only run when setting up a new machine. It is called [setup]
 - `~/.dotfiles/repos/repos.sh` - clones favorite repos
 - `~/.macos/macos_defaults.sh` - sets all OSX defaults just the way I like 'em. ;)
   - Here is a good reference [OSX Default Values Command Reference](https://github.com/kevinSuttle/osxdefaults/blob/master/REFERENCE.md)
-
-### Components
-
-- Anything with an extension of `.zsh` in `~/.oh-my-zsh/custom` will get automatically included into your shell.
-- Anything in `~/.dotfiles/bin/` is in your `$PATH` and available everywhere.
 
 
 
