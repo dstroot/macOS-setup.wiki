@@ -2,6 +2,8 @@
 - [Bootstrapping](https://github.com/dstroot/macOS-setup/wiki/Bootstrapping-a-new-system)
 - [Terminal](https://github.com/dstroot/macOS-setup/wiki/Terminal-setup)
 - [ZSH](https://github.com/dstroot/macOS-setup/wiki/ZSH)
+- [Scripts](https://github.com/dstroot/macOS-setup/wiki/Scripts)
+- [Aliases](https://github.com/dstroot/macOS-setup/wiki/Aliases)
 - [SSH](https://github.com/dstroot/macOS-setup/wiki/SSH)
 - [Mackup](https://github.com/dstroot/macOS-setup/wiki/Mackup)
 - [Homebrew](https://github.com/dstroot/macOS-setup/wiki/Homebrew)
