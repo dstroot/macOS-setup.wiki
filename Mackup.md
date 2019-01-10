@@ -1,6 +1,6 @@
 ## Introduction
 
-Dotfiles, so called because the filename begins with a `.` are found in a user's home directory. These files are normally hidden from view and are created/modified as you install and configure your machine. They are basically configuration files.  
+Dotfiles, so called because the filename begins with a "." are found in a user's home directory. These files are normally hidden from view and are created/modified as you install and configure your machine. They are basically configuration files.  
 
 Initially people created a directory called `.dotfiles` in their home directory, moved their dotfiles there, and symlinked them back to their original locations. Then they turned this into a git repository so they can save and version changes, back them up to GitHub, and use them across machines. Pretty cool right?
 
