@@ -14,11 +14,15 @@ This will all be scripted for us but here are the manual steps just in case:
 
 XCode command line tools:
 
-`xcode-select --install`
+```sh
+xcode-select --install
+```
 
 When running Mojave or higher (10.14+) you will also need to install the additional SDK headers:
 
-`sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /`
+```sh
+sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
+```
 
 ### Pyenv
 
