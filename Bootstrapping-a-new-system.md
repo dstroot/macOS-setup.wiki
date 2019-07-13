@@ -10,7 +10,7 @@
        - Now create the user you actually want (using caps here will work!), and of course make it an admin account
        - Restart. Then log in with your newly created admin account and go through the setup process as normal
        - Go back into System Preferences -> Users & Groups and delete your temp account
-    1. **iCloud** As part of the Setup Assistant it should have you sign into iCloud - let everything sync up. This is just part of the first sign on after you install macOS.  Make sure everything is downloaded here before you proceed: ![iCloud](https://github.com/dstroot/macOS-setup/blob/master/media/iCloud.png)
+    1. **iCloud** As part of the Setup Assistant it should have you sign into iCloud - let everything sync up. This is just part of the first sign on after you install macOS.  Make sure everything is downloaded here before you proceed: ![iCloud](https://github.com/dstroot/macOS-setup/blob/master/media/iCloud_files.png)
 1. **Backup:** This is a brand new, fresh system. Do a full, complete backup as your starting point! Time Machine works pretty well. If using Time Machine open it's preferences and manually exclude: ~/Code and ~/Go (already backed up/managed elsewhere). :)
 1. **Strap** Use "strap" to bootstrap your system. Strap sets appropriate MacOS security settings, performs MacOS updates, installs [Homebrew](https://brew.sh/), installs Xcode Command Line Tools (for compilers and Unix tools), configures GitHub, and clones your .dotfiles.  
     1. OK, here we go - open a browser window, go to [github.com](https://github.com/) and log into GiHub.
