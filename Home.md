@@ -4,7 +4,7 @@ Welcome to the macOS-setup wiki! The place the start is the overview [here](http
 
 The strap script is the main driver. It works like this:
 
-```
+```txt
 Strap -> | Sets some configuration and security settings
              |-> | Disables Java in Safari (for better security)
                  | Enables the macOS screensaver password immediately (for better security)
