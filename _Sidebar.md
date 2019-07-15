@@ -8,3 +8,4 @@
 - [Mackup](https://github.com/dstroot/macOS-setup/wiki/Mackup)
 - [Homebrew](https://github.com/dstroot/macOS-setup/wiki/Homebrew)
 - [Python](https://github.com/dstroot/macOS-setup/wiki/Python)
+- [Manual Setup Steps](https://github.com/dstroot/macOS-setup/wiki/Manual)
