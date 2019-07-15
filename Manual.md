@@ -25,6 +25,5 @@
 
 ### Troubleshooting
 - If macOS finder runs very slowly: `rm ~/Library/Caches/CloudKit/CloudKitMetadata*;killall cloudd`
-- Install docker https://docs.docker.com/docker-for-mac/install/#download-docker-for-mac
 
 
