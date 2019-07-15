@@ -8,4 +8,4 @@
 
 ### Components
 
-Anything with an extension of .zsh in ~/.oh-my-zsh/custom will get automatically included into your shell.
+Anything with an extension of .zsh in ~/.oh-my-zsh/custom will get automatically included into your shell.  This is backed up by Mackup and stored in iCloud.
