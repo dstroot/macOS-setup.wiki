@@ -7,7 +7,7 @@
 * We have to manually install Docker. [Docker](https://docs.docker.com/docker-for-mac/install/#download-docker-for-mac)
 
 ### Install your printer
-1.  Install the printer software. //tower/Volumes/Software/Drivers
+1.  Install the printer software. //tower/Volumes/Software/Drivers or [HP Drivers](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-pro-m452-series/7326532/model/7326533)
 2.  Go ahead and manually install your printer via "System Preferences/Printers & Scanners".
 3.  Print a test page.
 
