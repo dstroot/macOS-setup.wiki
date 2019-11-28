@@ -1,10 +1,14 @@
 ## Here are the steps
 
+1. **Backup**
+    1. Backup the ~/code directory (use ~/.dotfiles/macos/rsync_command.sh)
+    1. Backup the ~/go/dstroot directory (use ~/.dotfiles/macos/rsync_command.sh)
+    2. Either backup or clear out ~/Downloads
 1. **Install macOS** (in case this isn't a brand new system and you are reloading). The Setup Assistant will launch once you turn the computer on. Here you’ll enter your language, time zone, Apple ID, and so on. I choose not to use “Migration Assistant”, and set up my computer from scratch. 
     1. **Updates** The first thing you should do is update macOS to get the latest security updates and patches. Install all updates. Yes, seriously, even on a new system. Also **turn on automatic updates** - you will be prompted to do so on a new system.  NOTE: Strap does this below also.  
     1. **Check disk** Run Diskutil and check disk and repair permissions. Yup, we're anal here.
     1. **Capitalized user account** If you are really OCD and want a capitalized user account here's how to do it:
-       - Create a temp user (I used `temp` for both user name and account name). Make sure the temp user is an adminstrator.
+       - Create a temp user (I used `temp` for both user name and account name). Make sure the temp user is an administrator.
        - Log in using the temp account.
        - Go to System Preferences -> Users & Groups, and click the lock to be able to edit users.
        - Now create the user you actually want (using caps here will work!), and of course make it an admin account
