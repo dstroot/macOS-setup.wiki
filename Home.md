@@ -4,7 +4,7 @@ Welcome to the macOS-setup wiki! The place the start is the overview [here](http
 
 The strap script is the main driver. It works like this:
 
-```txt
+<pre>
 Strap -> | Sets some configuration and security settings
              |-> | Disables Java in Safari (for better security)
                  | Enables the macOS screensaver password immediately (for better security)
@@ -23,4 +23,4 @@ Strap -> | Sets some configuration and security settings
          | Clones dotfiles from a user's https://github.com/username/dotfiles repository and runs script/setup to configure them. We leverage this to call other scripts.
          | Clones a user's https://github.com/username/homebrew-brewfile repository and installs software specified in the user's Brewfile (or from the .Brewfile in their home directory).
          | Set's up Git = set Git's name, email and GitHub token.
-```
+</pre>
