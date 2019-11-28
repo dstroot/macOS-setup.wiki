@@ -6,12 +6,12 @@ The strap script is the main driver. It works like this:
 
 <pre>
 Strap -> | Sets some configuration and security settings
-             |-> | Disables Java in Safari (for better security)
-                 | Enables the macOS screensaver password immediately (for better security)
-                 | Enables the macOS application firewall (for better security)
-                 | Enables full-disk encryption and saves the FileVault Recovery Key to the Desktop 
-                 | Adds a Found this computer? message to the login screen (for machine recovery)
-                 | Installs the latest macOS software updates (for better security)
+         |-> | Disables Java in Safari (for better security)
+             | Enables the macOS screensaver password immediately (for better security)
+             | Enables the macOS application firewall (for better security)
+             | Enables full-disk encryption and saves the FileVault Recovery Key to the Desktop 
+             | Adds a Found this computer? message to the login screen (for machine recovery)
+             | Installs the latest macOS software updates (for better security)
          | Installs Xcode Command Line Tools
              |-> | Installs the Xcode Command Line Tools (for compilers and Unix tools)
                  | Agree to the Xcode license (for using compilers without prompts)
